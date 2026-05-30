@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Routine - Juan David Bernal</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e1e2f 100%);
+            color: #f8fafc;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 950px;
+            width: 100%;
+            background: rgba(30, 41, 59, 0.7);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border: 1px solid rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            box-sizing: border-box;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid rgba(56, 189, 248, 0.2);
+            padding-bottom: 20px;
+        }
+        h1 {
+            color: #38bdf8;
+            font-size: 2.8rem;
+            margin: 0 0 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            color: #94a3b8;
+            font-size: 1.2rem;
+            font-weight: 400;
+        }
+        .grid {
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+        }
+        .card {
+            background: rgba(15, 23, 42, 0.6);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: row;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+        .image-area {
+            width: 40%;
+            min-width: 250px;
+            background: #1e293b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+        .image-area img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .text-area {
+            width: 60%;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .time {
+            font-weight: 700;
+            color: #38bdf8;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .eng {
+            font-size: 1.25rem;
+            font-weight: 500;
+            line-height: 1.6;
+            color: #f1f5f9;
+            margin-bottom: 12px;
+        }
+        .esp {
+            font-size: 0.95rem;
+            color: #94a3b8;
+            line-height: 1.5;
+            font-style: italic;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 10px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            font-size: 1.4rem;
+            color: #38bdf8;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        /* Ajuste para pantallas pequeñas */
+        @media (max-width: 768px) {
+            .card {
+                flex-direction: column;
+            }
+            .image-area, .text-area {
+                width: 100%;
+            }
+            .image-area {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Daily Routine</h1>
+            <div class="subtitle">Juan David Bernal • ADSO Software Development Student</div>
+        </header>
+
+        <div class="grid">
+            <!-- 1. Intro -->
+            <div class="card">
+                <div class="image-area">
+                    <img src="WhatsApp Image 2026-05-29 at 11.55.16 PM.jpeg" alt="Juan David Bernal">
+                </div>
+                <div class="text-area">
+                    <div class="time">Welcome</div>
+                    <div class="eng">"Hey everyone! Welcome to my presentation. My name is Juan David Bernal, I am 32 years old, and I live in Girón."</div>
+                    <div class="esp">¡Hola a todos! Bienvenidos a mi presentación. Mi nombre es Juan David Bernal, tengo 32 años y vivo en Girón.</div>
+                </div>
+            </div>
+
+            <!-- 2. Mañana -->
+            <div class="card">
+                <div class="image-area">
+                    <img src="Gemini_Generated_Image_1c1p5e1c1p5e1c1p.png" alt="Morning Routine">
+                </div>
+                <div class="text-area">
+                    <div class="time">6:00 AM • Morning</div>
+                    <div class="eng">"Every day, I wake up at 6:00 a.m. I brush my teeth and take a shower to get ready for the day."</div>
+                    <div class="esp">Todos los días me despierto a las 6:00 a.m. Me cepillo los dientes y me baño para alistarme para el día.</div>
+                </div>
+            </div>
+
+            <!-- 3. Trabajo -->
+            <div class="card">
+                <div class="image-area">
+                    <img src="Moto.jpeg" alt="Motorcycle Work">
+                </div>
+                <div class="text-area">
+                    <div class="time">8:00 AM • Work</div>
+                    <div class="eng">"At 8:00 a.m., I ride my motorcycle to work. I do delivery services for a supermarket."</div>
+                    <div class="esp">A las 8:00 a.m., voy en mi moto al trabajo. Hago servicios de domicilios para un supermercado.</div>
+                </div>
+            </div>
+
+            <!-- 4. Almuerzo -->
+            <div class="card">
+                <div class="image-area">
+                    <img src="almuerzo.jpeg" alt="Lunchtime">
+                </div>
+                <div class="text-area">
+                    <div class="time">2:00 PM • Lunchtime</div>
+                    <div class="eng">"I come back home at 2:00 p.m. to have lunch. I don't eat beef or pork because I don't like them, so I prefer other options."</div>
+                    <div class="esp">Regreso a casa a las 2:00 p.m. para almorzar. No como carne de res ni de cerdo porque no me gustan, así que prefiero otras opciones.</div>
+                </div>
+            </div>
+
+            <!-- 5. Tarde (Estudio y Hobbies) -->
+            <div class="card">
+                <div class="image-area">
+                    <img src="cubo.jpeg" alt="Programming & Speedcubing">
+                </div>
+                <div class="text-area">
+                    <div class="time">Afternoon • Studies & Hobbies</div>
+                    <div class="eng">"In the afternoon, I spend my time studying software programming and practicing with my 3x3x3 Rubik's cube. I love speedcubing!"</div>
+                    <div class="esp">En la tarde, paso mi tiempo estudiando programación de software y practicando con mi cubo de Rubik 3x3x3. ¡Me encanta el speedcubing!</div>
+                </div>
+            </div>
+
+            <!-- 6. SENA -->
+            <div class="card">
+                <div class="image-area">
+                    <img src="sena.jpeg" alt="SENA Classes">
+                </div>
+                <div class="text-area">
+                    <div class="time">6:00 PM • Evening Classes</div>
+                    <div class="eng">"At 6:00 p.m., I go to SENA to attend my classes. I am focused on learning software analysis and development."</div>
+                    <div class="esp">A las 6:00 p.m., voy al SENA a asistir a mi clases. Estoy enfocado en aprender análisis y desarrollo de software.</div>
+                </div>
+            </div>
+
+            <!-- 7. Noche -->
+            <div class="card">
+                <div class="image-area">
+                    <img src="fam.jpeg" alt="Family Time">
+                </div>
+                <div class="text-area">
+                    <div class="time">Night • Family Time</div>
+                    <div class="eng">"When I get back home, I have dinner. Then, I watch the night soap operas on TV with my mom."</div>
+                    <div class="esp">Cuando regreso a casa, ceno. Luego, veo las telenovelas de la noche en la televisión con mi mamá.</div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            "Thanks for watching! Catch you later!"
+        </footer>
+    </div>
+
+</body>
+</html>
